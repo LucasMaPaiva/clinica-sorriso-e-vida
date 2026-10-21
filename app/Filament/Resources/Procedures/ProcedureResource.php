@@ -33,12 +33,12 @@ class ProcedureResource extends Resource
 
     public static function form(Schema $s): Schema
     {
-        return $s->components([TextInput::make('name')->label('Nome')->required(), TextInput::make('duration_minutes')->label('Duração')->suffix('min')->numeric()->integer()->minValue(5)->required()->default(30), TextInput::make('price')->label('Valor')->prefix('R$')->numeric()->step('0.01'), Textarea::make('description')->label('Descrição')->columnSpanFull(), Select::make('dentists')->label('Dentistas')->relationship('dentists', 'name')->multiple()->preload()->searchable()->columnSpanFull(), Toggle::make('active')->label('Ativo')->default(true)]);
+        return $s->components([TextInput::make('name')->label('Nome')->required(), TextInput::make('duration_minutes')->label('Duração')->suffix('min')->numeric()->integer()->minValue(5)->required()->default(30), TextInput::make('price')->label('Valor')->prefix('R$')->numeric()->step('0.01'), Textarea::make('description')->label('Descrição')->columnSpanFull(), Select::make('dentists')->label('Profissionais')->relationship('dentists', 'name')->multiple()->preload()->searchable()->columnSpanFull(), Toggle::make('active')->label('Ativo')->default(true)]);
     }
 
     public static function table(Table $t): Table
     {
-        return $t->columns([TextColumn::make('name')->label('Procedimento')->searchable()->sortable(), TextColumn::make('duration_minutes')->label('Duração')->suffix(' min')->sortable(), TextColumn::make('price')->label('Valor')->money('BRL')->placeholder('Sob consulta'), TextColumn::make('dentists.name')->label('Dentistas')->badge()->limitList(3), IconColumn::make('active')->label('Ativo')->boolean()])->defaultSort('name')->recordActions([EditAction::make()]);
+        return $t->columns([TextColumn::make('name')->label('Procedimento')->searchable()->sortable(), TextColumn::make('duration_minutes')->label('Duração')->suffix(' min')->sortable(), TextColumn::make('price')->label('Valor')->money('BRL')->placeholder('Sob consulta'), TextColumn::make('dentists.name')->label('Profissionais')->badge()->limitList(3), IconColumn::make('active')->label('Ativo')->boolean()])->defaultSort('name')->recordActions([EditAction::make()]);
     }
 
     public static function getPages(): array

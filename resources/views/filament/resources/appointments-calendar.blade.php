@@ -15,7 +15,7 @@
 
                 <div class="cs-cal-tools">
                     <select wire:model.live="dentistId" class="cs-cal-select">
-                        <option value="">Todos os dentistas</option>
+                        <option value="">Todos os profissionais</option>
                         @foreach ($this->dentists() as $id => $name)
                             <option value="{{ $id }}">{{ $name }}</option>
                         @endforeach

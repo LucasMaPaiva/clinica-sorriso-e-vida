@@ -24,11 +24,11 @@ class DentistResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedUserCircle;
 
-    protected static ?string $navigationLabel = 'Dentistas';
+    protected static ?string $navigationLabel = 'Profissionais';
 
-    protected static ?string $modelLabel = 'dentista';
+    protected static ?string $modelLabel = 'profissional';
 
-    protected static ?string $pluralModelLabel = 'dentistas';
+    protected static ?string $pluralModelLabel = 'profissionais';
 
     public static function form(Schema $s): Schema
     {
@@ -37,7 +37,7 @@ class DentistResource extends Resource
 
     public static function table(Table $t): Table
     {
-        return $t->columns([TextColumn::make('name')->label('Dentista')->searchable()->sortable(), TextColumn::make('cro')->label('CRO')->searchable(), TextColumn::make('specialty')->label('Especialidade')->placeholder('—'), TextColumn::make('procedures.name')->label('Procedimentos')->badge()->limitList(3), IconColumn::make('active')->label('Ativo')->boolean()])->defaultSort('name')->recordActions([EditAction::make()]);
+        return $t->columns([TextColumn::make('name')->label('Profissional')->searchable()->sortable(), TextColumn::make('cro')->label('CRO')->searchable(), TextColumn::make('specialty')->label('Especialidade')->placeholder('—'), TextColumn::make('procedures.name')->label('Procedimentos')->badge()->limitList(3), IconColumn::make('active')->label('Ativo')->boolean()])->defaultSort('name')->recordActions([EditAction::make()]);
     }
 
     public static function getPages(): array

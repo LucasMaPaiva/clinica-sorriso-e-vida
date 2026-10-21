@@ -31,12 +31,12 @@ class ScheduleBlockResource extends Resource
 
     public static function form(Schema $s): Schema
     {
-        return $s->components([Select::make('dentist_id')->label('Dentista')->relationship('dentist', 'name')->searchable()->preload()->required(), DateTimePicker::make('starts_at')->label('Início')->seconds(false)->required(), DateTimePicker::make('ends_at')->label('Fim')->seconds(false)->required()->after('starts_at'), TextInput::make('reason')->label('Motivo')->columnSpanFull()]);
+        return $s->components([Select::make('dentist_id')->label('Profissional')->relationship('dentist', 'name')->searchable()->preload()->required(), DateTimePicker::make('starts_at')->label('Início')->seconds(false)->required(), DateTimePicker::make('ends_at')->label('Fim')->seconds(false)->required()->after('starts_at'), TextInput::make('reason')->label('Motivo')->columnSpanFull()]);
     }
 
     public static function table(Table $t): Table
     {
-        return $t->columns([TextColumn::make('dentist.name')->label('Dentista')->searchable(), TextColumn::make('starts_at')->label('Início')->dateTime('d/m/Y H:i')->sortable(), TextColumn::make('ends_at')->label('Fim')->dateTime('d/m/Y H:i'), TextColumn::make('reason')->label('Motivo')->placeholder('—')])->defaultSort('starts_at', 'desc')->recordActions([EditAction::make()]);
+        return $t->columns([TextColumn::make('dentist.name')->label('Profissional')->searchable(), TextColumn::make('starts_at')->label('Início')->dateTime('d/m/Y H:i')->sortable(), TextColumn::make('ends_at')->label('Fim')->dateTime('d/m/Y H:i'), TextColumn::make('reason')->label('Motivo')->placeholder('—')])->defaultSort('starts_at', 'desc')->recordActions([EditAction::make()]);
     }
 
     public static function getPages(): array

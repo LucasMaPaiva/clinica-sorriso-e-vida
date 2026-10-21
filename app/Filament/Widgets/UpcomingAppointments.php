@@ -32,7 +32,7 @@ class UpcomingAppointments extends TableWidget
                     ->formatStateUsing(fn ($state) => $state->isToday() ? 'Hoje, '.$state->format('H:i') : ($state->isTomorrow() ? 'Amanhã, '.$state->format('H:i') : $state->format('d/m H:i')))
                     ->weight('semibold'),
                 TextColumn::make('patient.name')->label('Paciente')->description(fn (Appointment $r) => $r->patient->phone),
-                TextColumn::make('dentist.name')->label('Dentista'),
+                TextColumn::make('dentist.name')->label('Profissional'),
                 TextColumn::make('procedure.name')->label('Procedimento'),
                 TextColumn::make('status')->label('Status')->badge(),
                 TextColumn::make('source')->label('Origem')->badge()
