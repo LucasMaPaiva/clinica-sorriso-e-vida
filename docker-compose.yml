@@ -1,5 +1,5 @@
 # ============================================================
-# Clínica Sorriso e Vida — compose BASE (local e servidor)
+# Clínica — compose BASE (local e servidor)
 # Local:    make up  → carrega também o docker-compose.local.yml
 #           (postgres + evolution)
 # Servidor: sobe só este arquivo; DB_HOST no .env aponta para o

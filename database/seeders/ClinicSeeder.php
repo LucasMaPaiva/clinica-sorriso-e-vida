@@ -10,7 +10,7 @@ class ClinicSeeder extends Seeder
 {
     public function run(): void
     {
-        $dentist = Dentist::query()->firstOrCreate(['cro' => 'CRO-RR 0000'], ['name' => 'Dra. Ana Sorriso', 'specialty' => 'Clínica geral', 'active' => true]);
+        $dentist = Dentist::query()->firstOrCreate(['cro' => 'CRO-RR 0000'], ['name' => 'Dra. Ana Souza', 'specialty' => 'Clínica geral', 'active' => true]);
         $procedures = collect([
             ['name' => 'Avaliação odontológica', 'duration_minutes' => 30, 'price' => 120],
             ['name' => 'Limpeza', 'duration_minutes' => 45, 'price' => 180],

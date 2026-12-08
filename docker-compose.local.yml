@@ -1,5 +1,5 @@
 # ============================================================
-# Clínica Sorriso e Vida — compose LOCAL (só desenvolvimento)
+# Clínica — compose LOCAL (só desenvolvimento)
 # Adiciona o PostgreSQL 17 e a Evolution API ao ambiente base.
 # NUNCA usar no servidor — lá o banco é o do servidor.
 # ============================================================

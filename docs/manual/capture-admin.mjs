@@ -84,7 +84,7 @@ await evaluate(`(() => {
   const password = document.querySelector('input[type="password"]');
   if (!email || !password) throw new Error('Campos de login nao encontrados');
   const setValue = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set;
-  setValue.call(email, ${JSON.stringify(env.ADMIN_SEED_EMAIL || 'admin@sorrisoevida.com.br')});
+  setValue.call(email, ${JSON.stringify(env.ADMIN_SEED_EMAIL || 'admin@clinica.com.br')});
   email.dispatchEvent(new Event('input', { bubbles: true }));
   email.dispatchEvent(new Event('change', { bubbles: true }));
   setValue.call(password, ${JSON.stringify(env.ADMIN_SEED_PASSWORD || 'password')});

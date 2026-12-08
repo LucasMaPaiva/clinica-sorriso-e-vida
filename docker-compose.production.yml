@@ -1,5 +1,5 @@
 # ============================================================
-# Clínica Sorriso e Vida — compose PRODUÇÃO (servidor com Nginx Proxy Manager)
+# Clínica — compose PRODUÇÃO (servidor com Nginx Proxy Manager)
 # Anexa o nginx à rede externa proxy_network e remove a
 # publicação direta da porta (a 8000 já está ocupada por outro
 # projeto no servidor, e o NPM roteia pelo nome do container).

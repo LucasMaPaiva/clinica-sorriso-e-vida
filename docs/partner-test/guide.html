@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Roteiro de Teste em Dupla — Clínica Sorriso e Vida</title>
+  <title>Roteiro de Teste em Dupla — Clínica</title>
   <style>
     :root{--ink:#17343c;--muted:#62777c;--night:#102b33;--teal:#0b9f91;--mint:#eaf8f4;--line:#d8e8e5;--orange:#f29b38;--orange-soft:#fff2df;--red:#d95043;--green:#2e9f69;--paper:#fff}
     *{box-sizing:border-box}html,body{margin:0;padding:0;background:#dfeae8;color:var(--ink);font-family:Inter,"Segoe UI",Arial,sans-serif}body{counter-reset:page}@page{size:A4;margin:0}
     .page{position:relative;width:210mm;height:297mm;margin:0 auto 8mm;padding:15mm 16mm 13mm;overflow:hidden;background:var(--paper);page-break-after:always;counter-increment:page}.page:last-child{page-break-after:auto}
-    .page::before{content:"CLÍNICA SORRISO E VIDA  •  TESTE EM DUPLA";position:absolute;left:16mm;bottom:7mm;color:#81969a;font-size:7pt;font-weight:800;letter-spacing:.08em}.page::after{content:counter(page,decimal-leading-zero);position:absolute;right:16mm;bottom:7mm;color:#81969a;font-size:8pt;font-weight:900}.cover::before,.cover::after{display:none}
+    .page::before{content:"CLÍNICA  •  TESTE EM DUPLA";position:absolute;left:16mm;bottom:7mm;color:#81969a;font-size:7pt;font-weight:800;letter-spacing:.08em}.page::after{content:counter(page,decimal-leading-zero);position:absolute;right:16mm;bottom:7mm;color:#81969a;font-size:8pt;font-weight:900}.cover::before,.cover::after{display:none}
     h1,h2,h3,p{margin-top:0}h1{font-size:39pt;line-height:1.02;letter-spacing:-.045em}h2{margin-bottom:3mm;font-size:21pt;line-height:1.08;letter-spacing:-.025em}h3{margin-bottom:2mm;font-size:11.5pt}p,li,td,th{font-size:9pt;line-height:1.43}p{margin-bottom:3mm}ul,ol{margin:1.5mm 0 3mm;padding-left:5mm}li{margin-bottom:1.3mm}strong{color:var(--night)}
     .eyebrow{margin-bottom:2.3mm;color:var(--teal);font-size:7.8pt;font-weight:900;letter-spacing:.15em;text-transform:uppercase}.lead{max-width:165mm;color:var(--muted);font-size:10.8pt;line-height:1.5}.small{color:var(--muted);font-size:7.5pt;line-height:1.4}
     .header{display:flex;justify-content:space-between;gap:8mm;margin-bottom:6mm}.section-no{display:grid;flex:0 0 auto;width:14mm;height:14mm;place-items:center;border-radius:50%;background:var(--orange);color:white;font-size:11pt;font-weight:900}
@@ -31,7 +31,7 @@
 <body>
   <section class="page cover">
     <div class="cover-art"></div><div class="cover-content">
-      <div class="brand"><span class="logo">🦷</span><span>Clínica Sorriso e Vida</span></div>
+      <div class="brand"><span class="logo">🦷</span><span>Clínica</span></div>
       <div class="eyebrow" style="color:#ffc575">Guia do sócio • homologação</div>
       <h1>Roteiro de teste<br>em dupla</h1>
       <p class="subtitle">Prepare os dados, conecte o Evolution, teste o bot com dois celulares e confira tudo no painel administrativo.</p>
@@ -67,15 +67,15 @@
     <div class="command">./bin/prepare-partner-demo</div>
     <div class="success"><strong>Pode repetir:</strong> o comando atualiza os mesmos registros em vez de criar cópias. A data bloqueada é renovada para a próxima segunda-feira.</div>
     <h3 style="margin-top:6mm">O que deve aparecer no terminal</h3>
-    <div class="command">Ambiente de demonstração preparado com sucesso.<br><br>Dentistas: Dra. Ana Sorriso e Dr. Bruno Vida<br>Procedimentos: 4 opções de teste<br>Expediente: segunda a sexta, 08:00–12:00 e 14:00–18:00<br>Data indisponível: <strong>DD/MM/AAAA</strong> para Dra. Ana Sorriso</div>
+    <div class="command">Ambiente de demonstração preparado com sucesso.<br><br>Dentistas: Dra. Ana Souza e Dr. Bruno Lima<br>Procedimentos: 4 opções de teste<br>Expediente: segunda a sexta, 08:00–12:00 e 14:00–18:00<br>Data indisponível: <strong>DD/MM/AAAA</strong> para Dra. Ana Souza</div>
     <div class="warning danger"><strong>Proteção:</strong> em ambiente marcado como produção o comando é bloqueado. O parâmetro <strong>--force</strong> existe para emergência consciente, mas não é recomendado para este teste.</div>
   </section>
 
   <section class="page">
     <div class="header"><div><div class="eyebrow">Dados criados</div><h2>O cenário de demonstração</h2></div><span class="section-no">3</span></div>
     <div class="grid-2">
-      <div class="card soft"><div class="icon">A</div><h3>Dra. Ana Sorriso</h3><p><strong>Especialidade:</strong> Clínica geral</p><p><strong>Atende:</strong> avaliação, limpeza, restauração simples e avaliação de clareamento.</p><p><strong>Exceção:</strong> fica indisponível na data indicada pelo comando.</p></div>
-      <div class="card warm"><div class="icon">B</div><h3>Dr. Bruno Vida</h3><p><strong>Especialidade:</strong> Dentística</p><p><strong>Atende:</strong> avaliação, limpeza e restauração simples.</p><p><strong>Exceção:</strong> continua disponível na mesma data bloqueada para Ana.</p></div>
+      <div class="card soft"><div class="icon">A</div><h3>Dra. Ana Souza</h3><p><strong>Especialidade:</strong> Clínica geral</p><p><strong>Atende:</strong> avaliação, limpeza, restauração simples e avaliação de clareamento.</p><p><strong>Exceção:</strong> fica indisponível na data indicada pelo comando.</p></div>
+      <div class="card warm"><div class="icon">B</div><h3>Dr. Bruno Lima</h3><p><strong>Especialidade:</strong> Dentística</p><p><strong>Atende:</strong> avaliação, limpeza e restauração simples.</p><p><strong>Exceção:</strong> continua disponível na mesma data bloqueada para Ana.</p></div>
     </div>
     <div class="shot-wrap"><img class="shot" src="../manual/assets/09-dentistas-lista.png" alt="Lista com dois dentistas"><span class="caption">Painel › Dentistas após executar o comando</span></div>
     <table>
@@ -156,7 +156,7 @@
       <div class="step"><b>1</b><div><h3>Abra a conversa</h3><p>No celular A, envie <strong>menu</strong> ao número conectado no Evolution.</p></div></div>
       <div class="step"><b>2</b><div><h3>Escolha agendar</h3><p>Responda <strong>1</strong>. Informe o nome completo se o bot pedir.</p></div></div>
       <div class="step"><b>3</b><div><h3>Escolha um procedimento comum</h3><p>Use <strong>Avaliação odontológica</strong>, <strong>Limpeza</strong> ou <strong>Restauração simples</strong>.</p></div></div>
-      <div class="step"><b>4</b><div><h3>Escolha Dr. Bruno Vida</h3><p>Responda com o número exibido ao lado do nome — a ordem pode variar.</p></div></div>
+      <div class="step"><b>4</b><div><h3>Escolha Dr. Bruno Lima</h3><p>Responda com o número exibido ao lado do nome — a ordem pode variar.</p></div></div>
       <div class="step"><b>5</b><div><h3>Digite a data bloqueada</h3><p>Use a data que apareceu no terminal ao executar o comando.</p></div></div>
       <div class="step"><b>6</b><div><h3>Escolha um horário e confirme</h3><p>Responda com o número do horário e depois <strong>sim</strong>.</p></div></div>
     </div>
@@ -173,7 +173,7 @@
   <section class="page">
     <div class="header"><div><div class="eyebrow">Teste 2 • celular B</div><h2>Bloqueio e nova tentativa</h2><p class="lead">Agora escolha a Dra. Ana na mesma data. O bot deve impedir aquele dia e aceitar outra data livre.</p></div><span class="section-no">10</span></div>
     <div class="grid-2">
-      <div class="card warm"><span class="badge orange">Parte A</span><h3 style="margin-top:3mm">Provar o bloqueio</h3><ol><li>Envie <strong>menu</strong>.</li><li>Escolha <strong>1 — Agendar consulta</strong>.</li><li>Escolha qualquer procedimento atendido por Ana.</li><li>Escolha <strong>Dra. Ana Sorriso</strong>.</li><li>Digite a data bloqueada.</li></ol><p><strong>Esperado:</strong> “Não há horários livres nessa data”.</p></div>
+      <div class="card warm"><span class="badge orange">Parte A</span><h3 style="margin-top:3mm">Provar o bloqueio</h3><ol><li>Envie <strong>menu</strong>.</li><li>Escolha <strong>1 — Agendar consulta</strong>.</li><li>Escolha qualquer procedimento atendido por Ana.</li><li>Escolha <strong>Dra. Ana Souza</strong>.</li><li>Digite a data bloqueada.</li></ol><p><strong>Esperado:</strong> “Não há horários livres nessa data”.</p></div>
       <div class="card soft"><span class="badge green">Parte B</span><h3 style="margin-top:3mm">Concluir em outra data</h3><ol><li>Sem reiniciar, envie outra data útil.</li><li>Escolha um horário livre.</li><li>Confira o resumo.</li><li>Responda <strong>sim</strong>.</li></ol><p><strong>Esperado:</strong> consulta criada para Ana na nova data.</p></div>
     </div>
     <h3 style="margin-top:7mm">Depois, testem juntos</h3>

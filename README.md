@@ -1,10 +1,10 @@
-# Clínica Sorriso e Vida — Agenda Odontológica
+# Clínica — Agenda Odontológica
 
 Sistema independente de agendamento odontológico com painel administrativo e atendimento automatizado pelo WhatsApp.
 
 ## Manual de uso
 
-- [Manual em PDF para recepção e pacientes](docs/Manual-de-Uso-Clinica-Sorriso-e-Vida.pdf)
+- [Manual em PDF para recepção e pacientes](docs/Manual-de-Uso-Clinica.pdf)
 - [Guia em PDF para teste em dupla e Evolution](docs/Guia-de-Teste-em-Dupla.pdf)
 - [Fonte editável do manual](docs/manual/manual.html)
 - [Fonte editável do guia de teste](docs/partner-test/guide.html)
@@ -31,7 +31,7 @@ make install
 
 - Painel: <http://localhost:8001/admin>
 - Evolution Manager: <http://localhost:8081/manager>
-- Login inicial: `admin@sorrisoevida.com.br`
+- Login inicial: `admin@clinica.com.br`
 - Senha inicial: `password` (troque antes de publicar)
 
 Os seeders criam uma dentista, quatro procedimentos e expediente de segunda a sexta, 8h–12h e 14h–18h. Substitua os exemplos no painel.

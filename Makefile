@@ -1,5 +1,5 @@
 # ============================================================
-# Clínica Sorriso e Vida — comandos do dia a dia
+# Clínica — comandos do dia a dia
 #
 #   make install  instala/atualiza tudo conforme APP_ENV e portas do .env
 #   make up       sobe o ambiente (local inclui postgres + evolution)

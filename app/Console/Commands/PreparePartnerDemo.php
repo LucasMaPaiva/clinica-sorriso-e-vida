@@ -39,12 +39,12 @@ class PreparePartnerDemo extends Command
 
             $ana = Dentist::query()->updateOrCreate(
                 ['cro' => 'CRO-RR 0000'],
-                ['name' => 'Dra. Ana Sorriso', 'specialty' => 'Clínica geral', 'active' => true],
+                ['name' => 'Dra. Ana Souza', 'specialty' => 'Clínica geral', 'active' => true],
             );
 
             $bruno = Dentist::query()->updateOrCreate(
                 ['cro' => 'CRO-RR 0001'],
-                ['name' => 'Dr. Bruno Vida', 'specialty' => 'Dentística', 'active' => true],
+                ['name' => 'Dr. Bruno Lima', 'specialty' => 'Dentística', 'active' => true],
             );
 
             $ana->procedures()->sync($procedures->pluck('id')->all());
